@@ -94,6 +94,8 @@ print(result["ending_balance"])     # 13946.68
 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [extract_statement.java](extract_statement.java) | OkHttp |
 | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | [extract_statement.cs](extract_statement.cs) | HttpClient (.NET 6+) |
 | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | [extract_statement.rb](extract_statement.rb) | Net::HTTP |
+| ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | [extract_statement.swift](extract_statement.swift) | URLSession |
+| ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [extract_statement.kt](extract_statement.kt) | OkHttp |
 
 
 Every example supports both **local file upload** and **URL-based submission**, plus optional webhook callbacks.
